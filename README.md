@@ -1,10 +1,10 @@
 # E-commerce Webhook Relay
 
+Receive signed store events once and deliver them to ERP, CRM and warehouse systems with retries.
+
+[Quick start](#quick-start) · [Event routing](#routing-events-to-targets) · [API reference](#api)
+
 [![CI](https://github.com/bahriy-dev/ecommerce-webhook-relay/actions/workflows/ci.yml/badge.svg)](https://github.com/bahriy-dev/ecommerce-webhook-relay/actions/workflows/ci.yml)
-![Node](https://img.shields.io/badge/node-%E2%89%A522.18-339933?logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-outbox-003B57?logo=sqlite&logoColor=white)
-![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A small, reliable **webhook relay** for e-commerce integrations. Your store (or payment
